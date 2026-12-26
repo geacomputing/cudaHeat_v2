@@ -9,6 +9,7 @@ ZARR = Path("sst_40_years.zarr")
 
 CHUNK_POINTS = 32
 LAT_BLOCK = 4
+MAX_GAP_HOURS = 3
 
 if ZARR.exists():
     raise FileExistsError(ZARR)
@@ -20,6 +21,8 @@ start = time.perf_counter()
 nlat = ds.sizes["latitude"]
 nlon = ds.sizes["longitude"]
 ntime = ds.sizes["time"]
+if not np.all(np.diff(ds.time.values) == np.timedelta64(1, "h")):
+    raise ValueError("Expected a continuous hourly time axis")
 
 written = 0
 removed = 0
@@ -46,14 +49,22 @@ for i in range(0, nlat, LAT_BLOCK):
     # Permanently missing points are treated as land.
     missing = block.isnull()
     land = missing.all("time").values
-    partial = missing.any("time").values & ~land
-    if partial.any():
-        ids = block.point.values[partial]
-        raise ValueError(f"Unexpected NaN at non-land points: {ids[:10].tolist()}")
     removed += int(land.sum())
     block = block.isel(point=np.flatnonzero(~land))
     if not block.sizes["point"]:
         continue
+    # Fill only bounded short gaps on the original hourly time axis.
+    values = block.values
+    for row in np.flatnonzero(np.isnan(values).any(axis=1)):
+        series = values[row]
+        bad = np.isnan(series)
+        edges = np.flatnonzero(np.diff(np.r_[False, bad, False]))
+        for left, right in edges.reshape(-1, 2):
+            if left == 0 or right == len(series) or right - left > MAX_GAP_HOURS:
+                raise ValueError(f"Unfillable gap at point {block.point.values[row]}, time index {left}, length {right-left}")
+            series[left:right] = np.linspace(series[left-1], series[right], right-left+2)[1:-1]
+    if np.isnan(values).any():
+        raise ValueError("NaN remains after interpolation")
     output = block.to_dataset(name="analysed_sst")
 
     if written == 0:
