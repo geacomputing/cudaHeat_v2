@@ -1,0 +1,934 @@
+GPU: NVIDIA GeForce RTX 4070 Laptop GPU | VRAM: 8.176 GB
+Zarr reading: 1.1353 s; 2.244 GB
+Calendar groups: 8784; sample counts: [10 40]
+
+WARMUP 1/1
+
+BATCH: 5 x 5
+RAM subset               : 0.0044 s
+CPU -> GPU               : 0.0391 s
+Climatology              : 0.0209 s
+90th percentile          : 0.0721 s
+Climatology expansion    : 0.0003 s
+Anomaly                  : 0.0010 s
+Threshold expansion      : 0.0003 s
+Exceedance mask          : 0.0007 s
+120-hour persistence     : 0.0031 s
+Event identification     : 0.0006 s
+Event count              : 0.0167 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.1159 s | 215.66 points/s | Pipeline: 156.73 points/s | Events: 1466
+
+REPETITION 1/4
+
+BATCH: 5 x 5
+RAM subset               : 0.0048 s
+CPU -> GPU               : 0.0386 s
+Climatology              : 0.0014 s
+90th percentile          : 0.0232 s
+Climatology expansion    : 0.0007 s
+Anomaly                  : 0.0008 s
+Threshold expansion      : 0.0003 s
+Exceedance mask          : 0.0005 s
+120-hour persistence     : 0.0023 s
+Event identification     : 0.0003 s
+Event count              : 0.0002 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.0298 s | 837.61 points/s | Pipeline: 341.01 points/s | Events: 1466
+Peak VRAM: 1.078 GB
+
+REPETITION 2/4
+
+BATCH: 5 x 5
+RAM subset               : 0.0043 s
+CPU -> GPU               : 0.0418 s
+Climatology              : 0.0015 s
+90th percentile          : 0.0220 s
+Climatology expansion    : 0.0004 s
+Anomaly                  : 0.0007 s
+Threshold expansion      : 0.0003 s
+Exceedance mask          : 0.0005 s
+120-hour persistence     : 0.0023 s
+Event identification     : 0.0003 s
+Event count              : 0.0002 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.0284 s | 881.81 points/s | Pipeline: 335.42 points/s | Events: 1466
+Peak VRAM: 1.078 GB
+
+REPETITION 3/4
+
+BATCH: 5 x 5
+RAM subset               : 0.0042 s
+CPU -> GPU               : 0.0387 s
+Climatology              : 0.0013 s
+90th percentile          : 0.0213 s
+Climatology expansion    : 0.0004 s
+Anomaly                  : 0.0006 s
+Threshold expansion      : 0.0003 s
+Exceedance mask          : 0.0004 s
+120-hour persistence     : 0.0021 s
+Event identification     : 0.0003 s
+Event count              : 0.0002 s
+GPU -> CPU               : 0.0000 s
+Compute: 0.0271 s | 922.59 points/s | Pipeline: 356.68 points/s | Events: 1466
+Peak VRAM: 1.078 GB
+
+REPETITION 4/4
+
+BATCH: 5 x 5
+RAM subset               : 0.0043 s
+CPU -> GPU               : 0.0417 s
+Climatology              : 0.0015 s
+90th percentile          : 0.0194 s
+Climatology expansion    : 0.0007 s
+Anomaly                  : 0.0007 s
+Threshold expansion      : 0.0003 s
+Exceedance mask          : 0.0004 s
+120-hour persistence     : 0.0021 s
+Event identification     : 0.0003 s
+Event count              : 0.0002 s
+GPU -> CPU               : 0.0000 s
+Compute: 0.0256 s | 976.69 points/s | Pipeline: 348.95 points/s | Events: 1466
+Peak VRAM: 1.078 GB
+
+WARMUP 1/1
+
+BATCH: 10 x 10
+RAM subset               : 0.0151 s
+CPU -> GPU               : 0.1508 s
+Climatology              : 0.0039 s
+90th percentile          : 0.0770 s
+Climatology expansion    : 0.0011 s
+Anomaly                  : 0.0021 s
+Threshold expansion      : 0.0009 s
+Exceedance mask          : 0.0014 s
+120-hour persistence     : 0.0099 s
+Event identification     : 0.0015 s
+Event count              : 0.0003 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.0983 s | 1017.75 points/s | Pipeline: 378.39 points/s | Events: 5796
+
+REPETITION 1/4
+
+BATCH: 10 x 10
+RAM subset               : 0.0159 s
+CPU -> GPU               : 0.1547 s
+Climatology              : 0.0037 s
+90th percentile          : 0.0754 s
+Climatology expansion    : 0.0011 s
+Anomaly                  : 0.0021 s
+Threshold expansion      : 0.0009 s
+Exceedance mask          : 0.0016 s
+120-hour persistence     : 0.0092 s
+Event identification     : 0.0015 s
+Event count              : 0.0003 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.0960 s | 1041.50 points/s | Pipeline: 374.99 points/s | Events: 5796
+Peak VRAM: 1.680 GB
+
+REPETITION 2/4
+
+BATCH: 10 x 10
+RAM subset               : 0.0152 s
+CPU -> GPU               : 0.1526 s
+Climatology              : 0.0038 s
+90th percentile          : 0.0818 s
+Climatology expansion    : 0.0013 s
+Anomaly                  : 0.0021 s
+Threshold expansion      : 0.0011 s
+Exceedance mask          : 0.0014 s
+120-hour persistence     : 0.0088 s
+Event identification     : 0.0015 s
+Event count              : 0.0004 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.1023 s | 977.23 points/s | Pipeline: 370.12 points/s | Events: 5796
+Peak VRAM: 1.682 GB
+
+REPETITION 3/4
+
+BATCH: 10 x 10
+RAM subset               : 0.0155 s
+CPU -> GPU               : 0.1594 s
+Climatology              : 0.0031 s
+90th percentile          : 0.0743 s
+Climatology expansion    : 0.0011 s
+Anomaly                  : 0.0022 s
+Threshold expansion      : 0.0009 s
+Exceedance mask          : 0.0014 s
+120-hour persistence     : 0.0081 s
+Event identification     : 0.0013 s
+Event count              : 0.0003 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.0929 s | 1076.67 points/s | Pipeline: 373.39 points/s | Events: 5796
+Peak VRAM: 1.682 GB
+
+REPETITION 4/4
+
+BATCH: 10 x 10
+RAM subset               : 0.0155 s
+CPU -> GPU               : 0.1525 s
+Climatology              : 0.0038 s
+90th percentile          : 0.0733 s
+Climatology expansion    : 0.0009 s
+Anomaly                  : 0.0020 s
+Threshold expansion      : 0.0008 s
+Exceedance mask          : 0.0014 s
+120-hour persistence     : 0.0089 s
+Event identification     : 0.0013 s
+Event count              : 0.0002 s
+GPU -> CPU               : 0.0000 s
+Compute: 0.0927 s | 1078.40 points/s | Pipeline: 383.49 points/s | Events: 5796
+Peak VRAM: 1.681 GB
+
+WARMUP 1/1
+
+BATCH: 15 x 15
+RAM subset               : 0.0332 s
+CPU -> GPU               : 0.3128 s
+Climatology              : 0.0080 s
+90th percentile          : 0.1779 s
+Climatology expansion    : 0.0018 s
+Anomaly                  : 0.0050 s
+Threshold expansion      : 0.0017 s
+Exceedance mask          : 0.0038 s
+120-hour persistence     : 0.0206 s
+Event identification     : 0.0029 s
+Event count              : 0.0006 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.2225 s | 1011.09 points/s | Pipeline: 395.72 points/s | Events: 12285
+
+REPETITION 1/4
+
+BATCH: 15 x 15
+RAM subset               : 0.0333 s
+CPU -> GPU               : 0.3132 s
+Climatology              : 0.0064 s
+90th percentile          : 0.1682 s
+Climatology expansion    : 0.0018 s
+Anomaly                  : 0.0047 s
+Threshold expansion      : 0.0014 s
+Exceedance mask          : 0.0034 s
+120-hour persistence     : 0.0197 s
+Event identification     : 0.0030 s
+Event count              : 0.0006 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.2095 s | 1073.93 points/s | Pipeline: 404.61 points/s | Events: 12285
+Peak VRAM: 2.745 GB
+
+REPETITION 2/4
+
+BATCH: 15 x 15
+RAM subset               : 0.0332 s
+CPU -> GPU               : 0.3086 s
+Climatology              : 0.0067 s
+90th percentile          : 0.1806 s
+Climatology expansion    : 0.0020 s
+Anomaly                  : 0.0054 s
+Threshold expansion      : 0.0017 s
+Exceedance mask          : 0.0035 s
+120-hour persistence     : 0.0198 s
+Event identification     : 0.0038 s
+Event count              : 0.0007 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.2243 s | 1003.00 points/s | Pipeline: 397.43 points/s | Events: 12285
+Peak VRAM: 2.747 GB
+
+REPETITION 3/4
+
+BATCH: 15 x 15
+RAM subset               : 0.0334 s
+CPU -> GPU               : 0.3104 s
+Climatology              : 0.0066 s
+90th percentile          : 0.1686 s
+Climatology expansion    : 0.0019 s
+Anomaly                  : 0.0045 s
+Threshold expansion      : 0.0014 s
+Exceedance mask          : 0.0032 s
+120-hour persistence     : 0.0193 s
+Event identification     : 0.0035 s
+Event count              : 0.0006 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.2099 s | 1071.83 points/s | Pipeline: 406.32 points/s | Events: 12285
+Peak VRAM: 2.746 GB
+
+REPETITION 4/4
+
+BATCH: 15 x 15
+RAM subset               : 0.0342 s
+CPU -> GPU               : 0.3046 s
+Climatology              : 0.0074 s
+90th percentile          : 0.1875 s
+Climatology expansion    : 0.0020 s
+Anomaly                  : 0.0052 s
+Threshold expansion      : 0.0016 s
+Exceedance mask          : 0.0036 s
+120-hour persistence     : 0.0204 s
+Event identification     : 0.0031 s
+Event count              : 0.0006 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.2316 s | 971.45 points/s | Pipeline: 394.39 points/s | Events: 12285
+Peak VRAM: 2.747 GB
+
+WARMUP 1/1
+
+BATCH: 20 x 20
+RAM subset               : 0.0659 s
+CPU -> GPU               : 0.6056 s
+Climatology              : 0.0115 s
+90th percentile          : 0.2965 s
+Climatology expansion    : 0.0035 s
+Anomaly                  : 0.0080 s
+Threshold expansion      : 0.0025 s
+Exceedance mask          : 0.0054 s
+120-hour persistence     : 0.0336 s
+Event identification     : 0.0052 s
+Event count              : 0.0008 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.3672 s | 1089.37 points/s | Pipeline: 385.08 points/s | Events: 20767
+
+REPETITION 1/4
+
+BATCH: 20 x 20
+RAM subset               : 0.0596 s
+CPU -> GPU               : 0.6001 s
+Climatology              : 0.0126 s
+90th percentile          : 0.3187 s
+Climatology expansion    : 0.0033 s
+Anomaly                  : 0.0086 s
+Threshold expansion      : 0.0027 s
+Exceedance mask          : 0.0059 s
+120-hour persistence     : 0.0350 s
+Event identification     : 0.0054 s
+Event count              : 0.0011 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.3935 s | 1016.52 points/s | Pipeline: 379.79 points/s | Events: 20767
+Peak VRAM: 4.231 GB
+
+REPETITION 2/4
+
+BATCH: 20 x 20
+RAM subset               : 0.0596 s
+CPU -> GPU               : 0.6014 s
+Climatology              : 0.0128 s
+90th percentile          : 0.3040 s
+Climatology expansion    : 0.0033 s
+Anomaly                  : 0.0086 s
+Threshold expansion      : 0.0027 s
+Exceedance mask          : 0.0055 s
+120-hour persistence     : 0.0348 s
+Event identification     : 0.0055 s
+Event count              : 0.0012 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.3787 s | 1056.11 points/s | Pipeline: 384.66 points/s | Events: 20767
+Peak VRAM: 4.205 GB
+
+REPETITION 3/4
+
+BATCH: 20 x 20
+RAM subset               : 0.0597 s
+CPU -> GPU               : 0.6061 s
+Climatology              : 0.0128 s
+90th percentile          : 0.3219 s
+Climatology expansion    : 0.0036 s
+Anomaly                  : 0.0097 s
+Threshold expansion      : 0.0031 s
+Exceedance mask          : 0.0071 s
+120-hour persistence     : 0.0361 s
+Event identification     : 0.0056 s
+Event count              : 0.0008 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.4010 s | 997.53 points/s | Pipeline: 374.93 points/s | Events: 20767
+Peak VRAM: 4.205 GB
+
+REPETITION 4/4
+
+BATCH: 20 x 20
+RAM subset               : 0.0587 s
+CPU -> GPU               : 0.6153 s
+Climatology              : 0.0114 s
+90th percentile          : 0.2959 s
+Climatology expansion    : 0.0034 s
+Anomaly                  : 0.0084 s
+Threshold expansion      : 0.0027 s
+Exceedance mask          : 0.0054 s
+120-hour persistence     : 0.0338 s
+Event identification     : 0.0051 s
+Event count              : 0.0008 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.3672 s | 1089.27 points/s | Pipeline: 384.13 points/s | Events: 20767
+Peak VRAM: 4.205 GB
+
+WARMUP 1/1
+
+BATCH: 22 x 22
+RAM subset               : 0.0715 s
+CPU -> GPU               : 0.6611 s
+Climatology              : 0.0169 s
+90th percentile          : 0.4668 s
+Climatology expansion    : 0.0046 s
+Anomaly                  : 0.0133 s
+Threshold expansion      : 0.0045 s
+Exceedance mask          : 0.0099 s
+120-hour persistence     : 0.0515 s
+Event identification     : 0.0076 s
+Event count              : 0.0010 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.5764 s | 839.73 points/s | Pipeline: 369.74 points/s | Events: 24841
+
+REPETITION 1/4
+
+BATCH: 22 x 22
+RAM subset               : 0.0719 s
+CPU -> GPU               : 0.6252 s
+Climatology              : 0.0156 s
+90th percentile          : 0.4063 s
+Climatology expansion    : 0.0036 s
+Anomaly                  : 0.0097 s
+Threshold expansion      : 0.0035 s
+Exceedance mask          : 0.0076 s
+120-hour persistence     : 0.0427 s
+Event identification     : 0.0071 s
+Event count              : 0.0010 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.4975 s | 972.94 points/s | Pipeline: 405.17 points/s | Events: 24841
+Peak VRAM: 4.940 GB
+
+REPETITION 2/4
+
+BATCH: 22 x 22
+RAM subset               : 0.0722 s
+CPU -> GPU               : 0.6186 s
+Climatology              : 0.0154 s
+90th percentile          : 0.3984 s
+Climatology expansion    : 0.0033 s
+Anomaly                  : 0.0109 s
+Threshold expansion      : 0.0030 s
+Exceedance mask          : 0.0072 s
+120-hour persistence     : 0.0434 s
+Event identification     : 0.0065 s
+Event count              : 0.0012 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.4896 s | 988.55 points/s | Pipeline: 410.01 points/s | Events: 24841
+Peak VRAM: 4.939 GB
+
+REPETITION 3/4
+
+BATCH: 22 x 22
+RAM subset               : 0.0735 s
+CPU -> GPU               : 0.6145 s
+Climatology              : 0.0143 s
+90th percentile          : 0.3609 s
+Climatology expansion    : 0.0033 s
+Anomaly                  : 0.0103 s
+Threshold expansion      : 0.0033 s
+Exceedance mask          : 0.0064 s
+120-hour persistence     : 0.0421 s
+Event identification     : 0.0071 s
+Event count              : 0.0009 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.4490 s | 1078.05 points/s | Pipeline: 425.68 points/s | Events: 24841
+Peak VRAM: 4.938 GB
+
+REPETITION 4/4
+
+BATCH: 22 x 22
+RAM subset               : 0.0711 s
+CPU -> GPU               : 0.6158 s
+Climatology              : 0.0139 s
+90th percentile          : 0.3669 s
+Climatology expansion    : 0.0034 s
+Anomaly                  : 0.0093 s
+Threshold expansion      : 0.0034 s
+Exceedance mask          : 0.0073 s
+120-hour persistence     : 0.0402 s
+Event identification     : 0.0068 s
+Event count              : 0.0012 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.4527 s | 1069.24 points/s | Pipeline: 424.71 points/s | Events: 24841
+Peak VRAM: 4.936 GB
+
+WARMUP 1/1
+
+BATCH: 24 x 24
+RAM subset               : 0.0849 s
+CPU -> GPU               : 0.6941 s
+Climatology              : 0.0199 s
+90th percentile          : 0.5355 s
+Climatology expansion    : 0.0047 s
+Anomaly                  : 0.0135 s
+Threshold expansion      : 0.0045 s
+Exceedance mask          : 0.0091 s
+120-hour persistence     : 0.0520 s
+Event identification     : 0.0081 s
+Event count              : 0.0012 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.6487 s | 887.88 points/s | Pipeline: 403.43 points/s | Events: 29382
+
+REPETITION 1/4
+
+BATCH: 24 x 24
+RAM subset               : 0.0848 s
+CPU -> GPU               : 0.6349 s
+Climatology              : 0.0164 s
+90th percentile          : 0.5206 s
+Climatology expansion    : 0.0052 s
+Anomaly                  : 0.0149 s
+Threshold expansion      : 0.0046 s
+Exceedance mask          : 0.0106 s
+120-hour persistence     : 0.0600 s
+Event identification     : 0.0089 s
+Event count              : 0.0011 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.6425 s | 896.43 points/s | Pipeline: 422.83 points/s | Events: 29382
+Peak VRAM: 5.699 GB
+
+REPETITION 2/4
+
+BATCH: 24 x 24
+RAM subset               : 0.0853 s
+CPU -> GPU               : 0.6599 s
+Climatology              : 0.0175 s
+90th percentile          : 0.4345 s
+Climatology expansion    : 0.0042 s
+Anomaly                  : 0.0120 s
+Threshold expansion      : 0.0040 s
+Exceedance mask          : 0.0087 s
+120-hour persistence     : 0.0499 s
+Event identification     : 0.0084 s
+Event count              : 0.0010 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.5405 s | 1065.68 points/s | Pipeline: 447.98 points/s | Events: 29382
+Peak VRAM: 5.698 GB
+
+REPETITION 3/4
+
+BATCH: 24 x 24
+RAM subset               : 0.0857 s
+CPU -> GPU               : 0.6344 s
+Climatology              : 0.0169 s
+90th percentile          : 0.4443 s
+Climatology expansion    : 0.0043 s
+Anomaly                  : 0.0124 s
+Threshold expansion      : 0.0038 s
+Exceedance mask          : 0.0077 s
+120-hour persistence     : 0.0496 s
+Event identification     : 0.0075 s
+Event count              : 0.0010 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.5478 s | 1051.53 points/s | Pipeline: 454.28 points/s | Events: 29382
+Peak VRAM: 5.698 GB
+
+REPETITION 4/4
+
+BATCH: 24 x 24
+RAM subset               : 0.0847 s
+CPU -> GPU               : 0.6452 s
+Climatology              : 0.0172 s
+90th percentile          : 0.4340 s
+Climatology expansion    : 0.0044 s
+Anomaly                  : 0.0113 s
+Threshold expansion      : 0.0036 s
+Exceedance mask          : 0.0076 s
+120-hour persistence     : 0.0494 s
+Event identification     : 0.0075 s
+Event count              : 0.0011 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.5363 s | 1074.05 points/s | Pipeline: 454.88 points/s | Events: 29382
+Peak VRAM: 5.698 GB
+
+WARMUP 1/1
+
+BATCH: 26 x 26
+RAM subset               : 0.0994 s
+CPU -> GPU               : 0.6468 s
+Climatology              : 0.0221 s
+90th percentile          : 0.6351 s
+Climatology expansion    : 0.0058 s
+Anomaly                  : 0.0162 s
+Threshold expansion      : 0.0048 s
+Exceedance mask          : 0.0121 s
+120-hour persistence     : 0.0627 s
+Event identification     : 0.0089 s
+Event count              : 0.0013 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.7694 s | 878.58 points/s | Pipeline: 445.98 points/s | Events: 34329
+
+REPETITION 1/4
+
+BATCH: 26 x 26
+RAM subset               : 0.0993 s
+CPU -> GPU               : 0.6628 s
+Climatology              : 0.0200 s
+90th percentile          : 0.6115 s
+Climatology expansion    : 0.0068 s
+Anomaly                  : 0.0151 s
+Threshold expansion      : 0.0046 s
+Exceedance mask          : 0.0116 s
+120-hour persistence     : 0.0611 s
+Event identification     : 0.0101 s
+Event count              : 0.0013 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.7425 s | 910.45 points/s | Pipeline: 449.28 points/s | Events: 34329
+Peak VRAM: 6.544 GB
+
+REPETITION 2/4
+
+BATCH: 26 x 26
+RAM subset               : 0.0999 s
+CPU -> GPU               : 0.6599 s
+Climatology              : 0.0192 s
+90th percentile          : 0.5026 s
+Climatology expansion    : 0.0055 s
+Anomaly                  : 0.0131 s
+Threshold expansion      : 0.0047 s
+Exceedance mask          : 0.0093 s
+120-hour persistence     : 0.0606 s
+Event identification     : 0.0089 s
+Event count              : 0.0012 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.6254 s | 1080.97 points/s | Pipeline: 488.03 points/s | Events: 34329
+Peak VRAM: 6.544 GB
+
+REPETITION 3/4
+
+BATCH: 26 x 26
+RAM subset               : 0.1001 s
+CPU -> GPU               : 0.6574 s
+Climatology              : 0.0191 s
+90th percentile          : 0.4930 s
+Climatology expansion    : 0.0046 s
+Anomaly                  : 0.0132 s
+Threshold expansion      : 0.0052 s
+Exceedance mask          : 0.0091 s
+120-hour persistence     : 0.0582 s
+Event identification     : 0.0086 s
+Event count              : 0.0012 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.6124 s | 1103.86 points/s | Pipeline: 493.44 points/s | Events: 34329
+Peak VRAM: 6.542 GB
+
+REPETITION 4/4
+
+BATCH: 26 x 26
+RAM subset               : 0.0999 s
+CPU -> GPU               : 0.6593 s
+Climatology              : 0.0217 s
+90th percentile          : 0.6454 s
+Climatology expansion    : 0.0052 s
+Anomaly                  : 0.0165 s
+Threshold expansion      : 0.0055 s
+Exceedance mask          : 0.0114 s
+120-hour persistence     : 0.0627 s
+Event identification     : 0.0093 s
+Event count              : 0.0013 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.7795 s | 867.24 points/s | Pipeline: 439.31 points/s | Events: 34329
+Peak VRAM: 6.543 GB
+
+WARMUP 1/1
+
+BATCH: 28 x 28
+RAM subset               : 0.1165 s
+CPU -> GPU               : 1.2162 s
+Climatology              : 0.0241 s
+90th percentile          : 0.6093 s
+Climatology expansion    : 0.0054 s
+Anomaly                  : 0.0161 s
+Threshold expansion      : 0.0058 s
+Exceedance mask          : 0.0104 s
+120-hour persistence     : 0.0667 s
+Event identification     : 0.0111 s
+Event count              : 0.0013 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.7505 s | 1044.67 points/s | Pipeline: 376.35 points/s | Events: 39576
+
+REPETITION 1/4
+
+BATCH: 28 x 28
+RAM subset               : 0.1170 s
+CPU -> GPU               : 1.2017 s
+Climatology              : 0.0245 s
+90th percentile          : 0.6040 s
+Climatology expansion    : 0.0060 s
+Anomaly                  : 0.0164 s
+Threshold expansion      : 0.0055 s
+Exceedance mask          : 0.0112 s
+120-hour persistence     : 0.0709 s
+Event identification     : 0.0109 s
+Event count              : 0.0015 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.7513 s | 1043.52 points/s | Pipeline: 378.72 points/s | Events: 39576
+Peak VRAM: 7.460 GB
+
+REPETITION 2/4
+
+BATCH: 28 x 28
+RAM subset               : 0.1161 s
+CPU -> GPU               : 1.1954 s
+Climatology              : 0.0230 s
+90th percentile          : 0.6963 s
+Climatology expansion    : 0.0061 s
+Anomaly                  : 0.0172 s
+Threshold expansion      : 0.0058 s
+Exceedance mask          : 0.0131 s
+120-hour persistence     : 0.0711 s
+Event identification     : 0.0103 s
+Event count              : 0.0015 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.8448 s | 928.08 points/s | Pipeline: 363.59 points/s | Events: 39576
+Peak VRAM: 7.458 GB
+
+REPETITION 3/4
+
+BATCH: 28 x 28
+RAM subset               : 0.1155 s
+CPU -> GPU               : 1.2608 s
+Climatology              : 0.0223 s
+90th percentile          : 0.6011 s
+Climatology expansion    : 0.0053 s
+Anomaly                  : 0.0166 s
+Threshold expansion      : 0.0052 s
+Exceedance mask          : 0.0102 s
+120-hour persistence     : 0.0674 s
+Event identification     : 0.0112 s
+Event count              : 0.0014 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.7411 s | 1057.85 points/s | Pipeline: 370.24 points/s | Events: 39576
+Peak VRAM: 7.459 GB
+
+REPETITION 4/4
+
+BATCH: 28 x 28
+RAM subset               : 0.1156 s
+CPU -> GPU               : 1.2089 s
+Climatology              : 0.0238 s
+90th percentile          : 0.5913 s
+Climatology expansion    : 0.0060 s
+Anomaly                  : 0.0152 s
+Threshold expansion      : 0.0061 s
+Exceedance mask          : 0.0111 s
+120-hour persistence     : 0.0700 s
+Event identification     : 0.0108 s
+Event count              : 0.0014 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.7361 s | 1065.04 points/s | Pipeline: 380.46 points/s | Events: 39576
+Peak VRAM: 7.459 GB
+
+WARMUP 1/1
+
+BATCH: 30 x 30
+RAM subset               : 0.1332 s
+CPU -> GPU               : 1.2159 s
+Climatology              : 0.0269 s
+90th percentile          : 0.6594 s
+Climatology expansion    : 0.0068 s
+Anomaly                  : 0.0684 s
+Threshold expansion      : 0.0054 s
+Exceedance mask          : 0.0133 s
+120-hour persistence     : 0.0756 s
+Event identification     : 0.0113 s
+Event count              : 0.0016 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.8690 s | 1035.69 points/s | Pipeline: 405.75 points/s | Events: 45099
+
+REPETITION 1/4
+
+BATCH: 30 x 30
+RAM subset               : 0.1352 s
+CPU -> GPU               : 1.3412 s
+Climatology              : 0.0291 s
+90th percentile          : 0.7560 s
+Climatology expansion    : 0.0068 s
+Anomaly                  : 0.0669 s
+Threshold expansion      : 0.0064 s
+Exceedance mask          : 0.0154 s
+120-hour persistence     : 0.0821 s
+Event identification     : 0.0123 s
+Event count              : 0.0015 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.9769 s | 921.31 points/s | Pipeline: 366.85 points/s | Events: 45099
+Peak VRAM: 7.250 GB
+
+REPETITION 2/4
+
+BATCH: 30 x 30
+RAM subset               : 0.1324 s
+CPU -> GPU               : 1.2257 s
+Climatology              : 0.0271 s
+90th percentile          : 0.6893 s
+Climatology expansion    : 0.0066 s
+Anomaly                  : 0.0688 s
+Threshold expansion      : 0.0056 s
+Exceedance mask          : 0.0126 s
+120-hour persistence     : 0.0807 s
+Event identification     : 0.0125 s
+Event count              : 0.0015 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.9050 s | 994.48 points/s | Pipeline: 397.67 points/s | Events: 45099
+Peak VRAM: 7.264 GB
+
+REPETITION 3/4
+
+BATCH: 30 x 30
+RAM subset               : 0.1338 s
+CPU -> GPU               : 1.2384 s
+Climatology              : 0.0270 s
+90th percentile          : 0.6581 s
+Climatology expansion    : 0.0062 s
+Anomaly                  : 0.0693 s
+Threshold expansion      : 0.0054 s
+Exceedance mask          : 0.0132 s
+120-hour persistence     : 0.0756 s
+Event identification     : 0.0114 s
+Event count              : 0.0015 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.8681 s | 1036.79 points/s | Pipeline: 401.73 points/s | Events: 45099
+Peak VRAM: 7.394 GB
+
+REPETITION 4/4
+
+BATCH: 30 x 30
+RAM subset               : 0.1317 s
+CPU -> GPU               : 1.2204 s
+Climatology              : 0.0253 s
+90th percentile          : 0.6656 s
+Climatology expansion    : 0.0063 s
+Anomaly                  : 0.0721 s
+Threshold expansion      : 0.0055 s
+Exceedance mask          : 0.0120 s
+120-hour persistence     : 0.0760 s
+Event identification     : 0.0125 s
+Event count              : 0.0015 s
+GPU -> CPU               : 0.0001 s
+Compute: 0.8772 s | 1026.03 points/s | Pipeline: 403.71 points/s | Events: 45099
+Peak VRAM: 7.393 GB
+
+WARMUP 1/1
+
+BATCH: 35 x 35
+RAM subset               : 0.1804 s
+CPU -> GPU               : 1.2764 s
+Climatology              : 0.0364 s
+90th percentile          : 1.0806 s
+Climatology expansion    : 0.0726 s
+Anomaly                  : 0.0285 s
+Threshold expansion      : 0.0089 s
+Exceedance mask          : 0.0198 s
+120-hour persistence     : 0.1028 s
+Event identification     : 0.0166 s
+Event count              : 0.0020 s
+GPU -> CPU               : 0.0001 s
+Compute: 1.3688 s | 894.96 points/s | Pipeline: 433.53 points/s | Events: 59073
+
+REPETITION 1/4
+
+BATCH: 35 x 35
+RAM subset               : 0.1872 s
+CPU -> GPU               : 1.2746 s
+Climatology              : 0.0383 s
+90th percentile          : 0.9444 s
+Climatology expansion    : 0.0744 s
+Anomaly                  : 0.0246 s
+Threshold expansion      : 0.0083 s
+Exceedance mask          : 0.0170 s
+120-hour persistence     : 0.1072 s
+Event identification     : 0.0155 s
+Event count              : 0.0020 s
+GPU -> CPU               : 0.0001 s
+Compute: 1.2320 s | 994.33 points/s | Pipeline: 454.74 points/s | Events: 59073
+Peak VRAM: 7.951 GB
+
+REPETITION 2/4
+
+BATCH: 35 x 35
+RAM subset               : 0.1867 s
+CPU -> GPU               : 1.2964 s
+Climatology              : 0.0371 s
+90th percentile          : 0.9244 s
+Climatology expansion    : 0.0736 s
+Anomaly                  : 0.0240 s
+Threshold expansion      : 0.0083 s
+Exceedance mask          : 0.0172 s
+120-hour persistence     : 0.1061 s
+Event identification     : 0.0168 s
+Event count              : 0.0020 s
+GPU -> CPU               : 0.0001 s
+Compute: 1.2098 s | 1012.56 points/s | Pipeline: 454.88 points/s | Events: 59073
+Peak VRAM: 7.950 GB
+
+REPETITION 3/4
+
+BATCH: 35 x 35
+RAM subset               : 0.1797 s
+CPU -> GPU               : 1.2708 s
+Climatology              : 0.0367 s
+90th percentile          : 0.8980 s
+Climatology expansion    : 0.0762 s
+Anomaly                  : 0.0252 s
+Threshold expansion      : 0.0077 s
+Exceedance mask          : 0.0176 s
+120-hour persistence     : 0.1008 s
+Event identification     : 0.0154 s
+Event count              : 0.0020 s
+GPU -> CPU               : 0.0001 s
+Compute: 1.1800 s | 1038.17 points/s | Pipeline: 465.68 points/s | Events: 59073
+Peak VRAM: 7.951 GB
+
+REPETITION 4/4
+
+BATCH: 35 x 35
+RAM subset               : 0.1807 s
+CPU -> GPU               : 1.2694 s
+Climatology              : 0.0367 s
+90th percentile          : 0.8945 s
+Climatology expansion    : 0.0742 s
+Anomaly                  : 0.0251 s
+Threshold expansion      : 0.0084 s
+Exceedance mask          : 0.0166 s
+120-hour persistence     : 0.1052 s
+Event identification     : 0.0154 s
+Event count              : 0.0020 s
+GPU -> CPU               : 0.0001 s
+Compute: 1.1784 s | 1039.57 points/s | Pipeline: 466.04 points/s | Events: 59073
+Peak VRAM: 7.946 GB
+
+WARMUP 1/1
+
+BATCH: 40 x 40
+RAM subset               : 0.2359 s
+CPU -> GPU               : 2.4081 s
+Climatology              : 0.0507 s
+OUT OF MEMORY: 40 x 40. Stopping subsequent configurations.
+
+BENCHMARK SUMMARY
+  Points |  Compute (s) |  Compute p/s | Pipeline p/s |  Peak VRAM
+      25 |       0.0277 |       902.20 |       344.98 |      1.078
+     100 |       0.0944 |      1059.09 |       374.19 |      1.682
+     225 |       0.2171 |      1037.42 |       401.02 |      2.747
+     400 |       0.3861 |      1036.32 |       381.96 |      4.231
+     484 |       0.4711 |      1028.90 |       417.36 |      4.940
+     576 |       0.5441 |      1058.61 |       451.13 |      5.699
+     676 |       0.6839 |       995.71 |       468.65 |      6.544
+     784 |       0.7462 |      1050.68 |       374.48 |      7.460
+     900 |       0.8911 |      1010.25 |       399.70 |      7.394
+    1225 |       1.1949 |      1025.37 |       460.28 |      7.951
+
+DETAILED MEDIAN TIMINGS (seconds)
+Operation                          25         100         225         400         484         576         676         784         900        1225
+RAM subset                     0.0043      0.0155      0.0334      0.0596      0.0720      0.0851      0.0999      0.1159      0.1331      0.1837
+CPU -> GPU                     0.0402      0.1537      0.3095      0.6038      0.6172      0.6400      0.6596      1.2053      1.2321      1.2727
+Climatology                    0.0014      0.0037      0.0067      0.0127      0.0149      0.0170      0.0196      0.0234      0.0271      0.0369
+90th percentile                0.0217      0.0749      0.1746      0.3113      0.3826      0.4394      0.5571      0.6026      0.6774      0.9112
+Climatology expansion          0.0005      0.0011      0.0019      0.0034      0.0033      0.0044      0.0054      0.0060      0.0064      0.0743
+Anomaly                        0.0007      0.0021      0.0050      0.0086      0.0100      0.0122      0.0142      0.0165      0.0690      0.0248
+Threshold expansion            0.0003      0.0009      0.0015      0.0027      0.0033      0.0039      0.0049      0.0057      0.0056      0.0083
+Exceedance mask                0.0004      0.0014      0.0035      0.0057      0.0073      0.0082      0.0104      0.0112      0.0129      0.0171
+120-hour persistence           0.0022      0.0088      0.0197      0.0349      0.0424      0.0497      0.0608      0.0705      0.0783      0.1056
+Event identification           0.0003      0.0014      0.0033      0.0054      0.0069      0.0079      0.0091      0.0108      0.0124      0.0154
+Event count                    0.0002      0.0003      0.0006      0.0010      0.0011      0.0010      0.0012      0.0014      0.0015      0.0020
+GPU -> CPU                     0.0000      0.0001      0.0001      0.0001      0.0001      0.0001      0.0001      0.0001      0.0001      0.0001
+
+Optimal configuration: {'points': 676, 'side': 26, 'median_compute_throughput': 995.7116225721427, 'median_pipeline_throughput': 468.6544498129117, 'peak_vram_gb': 6.543507456}
+JSON: /home/user/Documents/Gea/cudaHeat_v2/benchmark_results/benchmark.json
+Plot: /home/user/Documents/Gea/cudaHeat_v2/benchmark_results/benchmark_NVIDIA_GeForce_RTX_4070_Laptop_GPU___8_176_GB_20261226_133107_858326.png
+Step timings plot: /home/user/Documents/Gea/cudaHeat_v2/benchmark_results/step_timings_NVIDIA_GeForce_RTX_4070_Laptop_GPU___8_176_GB_20261226_133107_858326.png
