@@ -1,0 +1,9 @@
+name: cudaheat
+channels:
+  - defaults
+dependencies:
+  - cupy-xarray
+  - zarr
+  - s3fs
+  - h5netcdf
+  - matplotlib
