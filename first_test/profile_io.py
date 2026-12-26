@@ -198,8 +198,17 @@ def main():
                       results=[], optimal_configuration=None)
         db["devices"].setdefault(device_key(gpu), {"gpu": gpu, "runs": []})["runs"].append(report)
         save_database(db)
+        oom_limit = None
         for chunk in chunks:
-            sizes = [b for c, b in pairs if c == chunk]
+            sizes = []
+            for c, b in pairs:
+                if c != chunk:
+                    continue
+                if oom_limit is not None and b >= oom_limit:
+                    report["results"].append(dict(chunk=chunk, points=b, status="skipped_oom", global_oom_limit=oom_limit))
+                else:
+                    sizes.append(b)
+            save_database(db)
             if not sizes:
                 continue
             with tempfile.TemporaryDirectory(dir=args.scratch, prefix="cudaheat_input_") as tmp:
@@ -231,7 +240,12 @@ def main():
                             report["results"].append(dict(chunk=chunk, points=batch, status="oom",
                                 error=str(exc), completed_repetitions=runs,
                                 observed_peak_vram_gb=monitor.peak_gb if monitor else None))
-                            print(f"OOM: chunk {chunk}, batch {batch}; skipping larger batches for this chunk")
+                            oom_limit = batch if oom_limit is None else min(oom_limit, batch)
+                            report["global_oom_limit"] = oom_limit
+                            for b in sizes:
+                                if b > batch:
+                                    report["results"].append(dict(chunk=chunk, points=b, status="skipped_oom", global_oom_limit=oom_limit))
+                            print(f"OOM: chunk {chunk}, batch {batch}; skipping all batches >= {oom_limit} across remaining chunks")
                             break
                         finally:
                             cleanup()
