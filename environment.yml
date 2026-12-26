@@ -1,5 +1,6 @@
 name: cudaheat
 channels:
+  - conda-forge
   - defaults
 dependencies:
   - cupy-xarray
