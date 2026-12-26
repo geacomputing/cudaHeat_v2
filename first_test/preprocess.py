@@ -21,6 +21,9 @@ nlat = ds.sizes["latitude"]
 nlon = ds.sizes["longitude"]
 ntime = ds.sizes["time"]
 
+written = 0
+removed = 0
+
 for i in range(0, nlat, LAT_BLOCK):
 
     block = ds["analysed_sst"].isel(
@@ -40,9 +43,20 @@ for i in range(0, nlat, LAT_BLOCK):
         point=np.arange(i * nlon, i * nlon + block.sizes["point"])
     )
 
+    # Permanently missing points are treated as land.
+    missing = block.isnull()
+    land = missing.all("time").values
+    partial = missing.any("time").values & ~land
+    if partial.any():
+        ids = block.point.values[partial]
+        raise ValueError(f"Unexpected NaN at non-land points: {ids[:10].tolist()}")
+    removed += int(land.sum())
+    block = block.isel(point=np.flatnonzero(~land))
+    if not block.sizes["point"]:
+        continue
     output = block.to_dataset(name="analysed_sst")
 
-    if i == 0:
+    if written == 0:
 
         output.to_zarr(
             ZARR,
@@ -63,8 +77,12 @@ for i in range(0, nlat, LAT_BLOCK):
             append_dim="point"
         )
 
+    written += block.sizes["point"]
     print(f"Latitude rows: {min(i + LAT_BLOCK, nlat)}/{nlat}")
 
 ds.close()
+if not written:
+    raise ValueError("No valid ocean points found")
+print(f"Ocean points: {written}; removed permanently missing points: {removed}")
 
 print(f"Conversion time: {time.perf_counter() - start:.2f} s")
