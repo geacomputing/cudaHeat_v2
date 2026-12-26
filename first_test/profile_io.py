@@ -4,7 +4,7 @@ Run from repository root:
   python first_test/profile_io.py --source sst_40_years.zarr
   python first_test/profile_io.py --source sst_40_years.zarr --chunks 32 64 128 --batches 512 1024 2048
 
-Requires the same environment as test_40_years.py. Temporary rechunked
+Requires Xarray, CuPy, cupy-xarray, Zarr and Matplotlib. Temporary rechunked
 inputs and output stores are removed after use. Allow sufficient scratch space.
 """
 import argparse
@@ -23,7 +23,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from test_40_years import (
+from utils import (
     DEVICE, VRAMMonitor, benchmark, cleanup, summarize, temporal_groups,
     reduce_groups, detect_persistence, detect_events, device_key,
     load_database, save_database, OUTPUT_DIR,
